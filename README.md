@@ -1,4 +1,5 @@
-# 🚗 Pedal Trainer (2026 Computer Vision Term Project):        브레이크/엑셀 혼동 방지 훈련 프로그램
+# 🚗 Pedal Trainer (2026 Computer Vision Term Project):
+# 브레이크/엑셀 혼동 방지 훈련 프로그램
 
 Computer Vision 수업 프로젝트  
 카메라로 발 위치를 감지해서 주어진 주행 상황에 맞는 페달을 밟았는지 판별합니다.  
