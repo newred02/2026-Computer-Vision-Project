@@ -60,8 +60,6 @@ python main.py                      # 실행 (캘리브레이션 포함)
 
 \* 인위적 시뮬레이션. 평균은 정상·어둡게·밝게·따뜻한 색·그림자·실제 램프 6개 조건 기준.
 
-![색공간 비교](colorspace_comparison.png)
-
 - **HSV는 탈락**: 회색 바닥·어두운 바지처럼 채도가 낮은 영역에서 색상(Hue)이 불안정해, 조명이 바뀌면 화면 전체를 전경으로 잡습니다.
 - **Lab과 YUV는 모든 조건에서 같은 점수**: 둘 다 밝기와 색 성분을 분리해서 성능 차이가 없었습니다.
 - **YUV 채택**: 성능이 같으므로 수업에서 다룬 색공간(HSV, YUV)과 일관되도록 YUV 계열을 골랐습니다.
@@ -139,7 +137,6 @@ pedal_trainer/
 ├── config.py          # 설정값 / 시나리오
 ├── camera_detector.py # 카메라 번호 탐색 유틸
 ├── requirements.txt   # 필요한 패키지
-├── colorspace_comparison.png # 색공간 비교 그림 (README에서 사용)
 ├── calibration.json   # (실행 시 생성) 영역 + 자세 템플릿
 └── calibration_ref.npz# (실행 시 생성) 기준 화면
 ```
